@@ -1,4 +1,4 @@
-# Phase 1 — Foundational Triage & Visibility
+# Phase 1 - Foundational Triage & Visibility
 
 ## Task 1: SOC Foundational Triage and Incident Response Integration
 
